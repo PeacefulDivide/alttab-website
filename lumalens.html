@@ -53,6 +53,16 @@
             <h2 class="section-title">See it in action</h2>
         </section>
 
+        <!-- Promo video: shows a local poster; nothing loads from YouTube until the visitor presses play. -->
+        <div class="video-embed" data-youtube-id="6lH9mDzKEDg" data-title="LumaLens promo video">
+            <button type="button" class="video-play" aria-label="Play the LumaLens promo video">
+                <img src="images/lumalens/lumalens-promo-poster.jpg"
+                    alt="LumaLens promo video: dimmer than your lowest brightness" loading="lazy" width="1280" height="720">
+                <span class="video-play-icon" aria-hidden="true"></span>
+            </button>
+        </div>
+        <p class="video-note">Plays from YouTube in privacy-enhanced mode. Nothing loads from YouTube until you press play.</p>
+
         <div class="gallery gallery-phones">
             <img src="images/lumalens/lumalens-1.jpg"
                 alt="LumaLens main screen with filter intensity and pixel-shift interval sliders" loading="lazy">
@@ -155,6 +165,7 @@
     </footer>
 
     <script src="lightbox.js"></script>
+    <script src="video-embed.js"></script>
 </body>
 
 </html>

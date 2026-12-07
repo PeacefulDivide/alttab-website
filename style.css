@@ -368,6 +368,78 @@
             grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
         }
 
+        /* Click-to-play video (video-embed.js) */
+        .video-embed {
+            position: relative;
+            aspect-ratio: 16 / 9;
+            border: 1px solid var(--border-color);
+            border-radius: 0.75rem;
+            overflow: hidden;
+            background-color: var(--surface-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .video-embed iframe,
+        .video-play,
+        .video-play img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .video-play {
+            position: relative;
+            padding: 0;
+            background: none;
+            cursor: pointer;
+        }
+
+        .video-play img {
+            object-fit: cover;
+        }
+
+        .video-play-icon {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 76px;
+            height: 76px;
+            transform: translate(-50%, -50%);
+            border-radius: 50%;
+            background-color: rgba(15, 23, 42, 0.78);
+            box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+            transition: transform 0.15s ease, background-color 0.15s ease;
+        }
+
+        .video-play-icon::after {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 54%;
+            transform: translate(-50%, -50%);
+            border-style: solid;
+            border-width: 14px 0 14px 23px;
+            border-color: transparent transparent transparent #fff;
+        }
+
+        .video-play:hover .video-play-icon,
+        .video-play:focus-visible .video-play-icon {
+            transform: translate(-50%, -50%) scale(1.08);
+            background-color: var(--accent-blue);
+        }
+
+        .video-play:focus-visible {
+            outline: 3px solid var(--accent-blue);
+            outline-offset: -3px;
+        }
+
+        .video-note {
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            margin-bottom: 2rem;
+        }
+
         /* Screenshot viewer (lightbox.js) */
         img.zoomable {
             cursor: zoom-in;
