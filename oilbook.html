@@ -8,6 +8,8 @@
     <meta name="description"
         content="Oilbook is an offline maintenance log and oil change reminder app for cars, trucks, mowers, boats and small engines. No account, no ads, and no internet permission. Free on Google Play.">
     <link rel="stylesheet" href="style.css?v=2026-12-07">
+    <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+    <script src="theme.js" defer></script>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link rel="canonical" href="https://alttabtech.com/oilbook">
@@ -25,26 +27,29 @@
     <header>
         <div class="nav-container">
             <a href="/" class="brand-logo">AltTab<span>.</span></a>
-            <nav class="nav-links">
-                <a href="/">Home</a>
-                <a href="/about">About</a>
-                <a href="/products" class="active">Products</a>
-                <a href="/contact">Contact</a>
-            </nav>
+            <div class="nav-right">
+                <nav class="nav-links">
+                    <a href="/">Home</a>
+                    <a href="/about">About</a>
+                    <a href="/products" class="active">Products</a>
+                    <a href="/contact">Contact</a>
+                </nav>
+                <button type="button" class="theme-toggle" aria-label="Switch theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM11 1h2v3h-2zM11 20h2v3h-2zM1 11h3v2H1zM20 11h3v2h-3zM4.22 5.64l1.42-1.42 2.12 2.12-1.42 1.42zM16.24 17.66l1.42-1.42 2.12 2.12-1.42 1.42zM4.22 18.36l2.12-2.12 1.42 1.42-2.12 2.12zM16.24 6.34l2.12-2.12 1.42 1.42-2.12 2.12z"/></svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+                </button>
+            </div>
         </div>
     </header>
 
     <section class="hero">
-        <h1 class="hero-title">Oil<span>book</span></h1>
+        <img src="images/Oilbook.png" alt="" class="hero-icon">
+        <h1 class="hero-title">Oilbook <span class="hero-tagline">Car Maintenance Log</span></h1>
         <p class="hero-subtitle">The maintenance log for your whole garage: cars, trucks, motorcycles, mowers,
             generators, boats and more. No account, no ads, and it works with no signal.</p>
-        <a href="https://play.google.com/store/apps/details?id=com.alttabtechnologies.garagelog&pcampaignid=web_share"
-            target="_blank" class="btn-playstore" rel="noopener">
-            <svg viewBox="0 0 24 24">
-                <path
-                    d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.5,12.92 20.16,13.19L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z" />
-            </svg>
-            Get Free on Google Play
+        <a href="https://play.google.com/store/apps/details?id=com.alttabtechnologies.garagelog&pcampaignid=web_share" target="_blank" rel="noopener" class="store-badge">
+            <img class="badge-gp" src="images/badges/Badge_GetItOnGP_enus_Digital_Fullcolor_GooglePlay.svg" width="185" height="55"
+                alt="Get Oilbook on Google Play">
         </a>
     </section>
 
@@ -82,10 +87,10 @@
                 due, and works in a garage or barn with no signal because it never uses the internet at all.</p>
         </section>
 
-        <div class="product-card" style="grid-template-columns: 1fr;">
+        <div class="product-card card-single">
             <div class="product-info">
                 <span class="product-badge">Features</span>
-                <ul class="feature-bullets" style="margin-bottom: 0; margin-top: 0.75rem;">
+                <ul class="feature-bullets">
                     <li>Unlimited vehicles and equipment, free: cars, trucks, motorcycles, ATVs, boats, mowers,
                         generators, chainsaws, pressure washers, and power tools</li>
                     <li>Log a service in a few taps, with parts, cost, DIY or shop, notes, and receipt photos</li>
@@ -191,20 +196,21 @@
             </tbody>
         </table>
 
-        <div class="contact-box" style="text-align: left;">
+        <div class="contact-box box-left">
             <h2>Private by design</h2>
             <p>Oilbook has no internet permission, so it cannot send anything anywhere. There are no accounts, ads,
                 analytics, or crash-reporting libraries, and no location access. Everything you enter stays on your
                 phone, and backups go only where you choose to save them. The camera is used only when you scan a
                 barcode or take a photo. <a href="/privacy">Read the privacy policy</a>.</p>
-            <p style="margin-bottom: 0;">Questions or bug reports? <a
+            <p>Questions or bug reports? <a
                     href="mailto:support@alttabtech.com">support@alttabtech.com</a></p>
         </div>
+        <p class="legal-note">Google Play and the Google Play logo are trademarks of Google LLC.</p>
     </main>
 
     <footer>
         <p>&copy; 2026 AltTab Technologies LLC. All rights reserved.</p>
-        <p>Registered Limited Liability Company &bull; Android &amp; Windows Software Development</p>
+        <p>Android &amp; Windows Software Development</p>
         <p><a href="/privacy">Privacy Policy</a> &bull; <a href="/contact">Contact</a></p>
     </footer>
 

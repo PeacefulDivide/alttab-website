@@ -8,6 +8,8 @@
     <meta name="description"
         content="Shutter Shade is a native Windows blue light filter that turns off automatically for the games and creative apps you choose, so colors stay accurate when it matters.">
     <link rel="stylesheet" href="style.css?v=2026-12-07">
+    <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+    <script src="theme.js" defer></script>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link rel="canonical" href="https://alttabtech.com/shuttershade">
@@ -25,26 +27,30 @@
     <header>
         <div class="nav-container">
             <a href="/" class="brand-logo">AltTab<span>.</span></a>
-            <nav class="nav-links">
-                <a href="/">Home</a>
-                <a href="/about">About</a>
-                <a href="/products" class="active">Products</a>
-                <a href="/contact">Contact</a>
-            </nav>
+            <div class="nav-right">
+                <nav class="nav-links">
+                    <a href="/">Home</a>
+                    <a href="/about">About</a>
+                    <a href="/products" class="active">Products</a>
+                    <a href="/contact">Contact</a>
+                </nav>
+                <button type="button" class="theme-toggle" aria-label="Switch theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM11 1h2v3h-2zM11 20h2v3h-2zM1 11h3v2H1zM20 11h3v2h-3zM4.22 5.64l1.42-1.42 2.12 2.12-1.42 1.42zM16.24 17.66l1.42-1.42 2.12 2.12-1.42 1.42zM4.22 18.36l2.12-2.12 1.42 1.42-2.12 2.12zM16.24 6.34l2.12-2.12 1.42 1.42-2.12 2.12z"/></svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+                </button>
+            </div>
         </div>
     </header>
 
     <section class="hero">
-        <h1 class="hero-title">Shutter <span>Shade</span></h1>
+        <img src="images/ShutterShade.png" alt="" class="hero-icon">
+        <h1 class="hero-title">Shutter Shade <span class="hero-tagline">Auto Night Light</span></h1>
         <p class="hero-subtitle">A lightweight Windows night light that gets out of the way. Blue light reduction on by
             default, and off automatically for the apps where color matters.</p>
-        <a href="https://apps.microsoft.com/detail/9PMKZ4Q2LMV7?hl=en-us&gl=US&ocid=pdpshare" target="_blank"
-            class="btn-playstore" rel="noopener">
-            <svg viewBox="0 0 24 24" style="fill: currentColor;">
-                <path
-                    d="M3 5.5l7.5-1v7H3zM11.5 4.3L21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.3z" />
-            </svg>
-            Get Free on Microsoft Store
+        <a href="https://apps.microsoft.com/detail/9PMKZ4Q2LMV7?referrer=appbadge&mode=full" target="_blank" rel="noopener noreferrer"
+            class="store-badge">
+            <img class="badge-on-dark" src="https://get.microsoft.com/images/en-us%20light.svg" width="200" alt="Get it from Microsoft" loading="lazy">
+            <img class="badge-on-light" src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Get it from Microsoft" loading="lazy">
         </a>
     </section>
 
@@ -64,10 +70,10 @@
                 alt="Shutter Shade system tray menu with Enable Night Light, Settings and Exit" loading="lazy">
         </div>
 
-        <div class="product-card" style="grid-template-columns: 1fr;">
+        <div class="product-card card-single">
             <div class="product-info">
                 <span class="product-badge">Features</span>
-                <ul class="feature-bullets" style="margin-bottom: 0; margin-top: 0.75rem;">
+                <ul class="feature-bullets">
                     <li>Blue light reduction on by default, adjustable with a simple slider</li>
                     <li>Automatically restores display color accuracy for the programs you select (up to 5 apps free,
                         unlimited with Pro)</li>
@@ -117,21 +123,23 @@
             </tbody>
         </table>
 
-        <div class="contact-box" style="text-align: left;">
+        <div class="contact-box box-left">
             <h2>Private by design</h2>
             <p>No ads, no analytics, no tracking. To pause the filter for the apps on your exclusion list, Shutter
                 Shade reads the titles and process names of running windows. That stays in memory and is never saved or
                 sent anywhere. <a href="https://peacefuldivide.github.io/shuttershade-legal/" target="_blank"
                     rel="noopener">Shutter Shade privacy policy</a> &bull; <a href="/privacy">Company privacy
                     policy</a></p>
-            <p style="margin-bottom: 0;">Questions or bug reports? <a
+            <p>Questions or bug reports? <a
                     href="mailto:support@alttabtech.com">support@alttabtech.com</a></p>
         </div>
+
+        <p class="legal-note">Microsoft and the Microsoft Store logo are trademarks of the Microsoft group of companies.</p>
     </main>
 
     <footer>
         <p>&copy; 2026 AltTab Technologies LLC. All rights reserved.</p>
-        <p>Registered Limited Liability Company &bull; Android &amp; Windows Software Development</p>
+        <p>Android &amp; Windows Software Development</p>
         <p><a href="/privacy">Privacy Policy</a> &bull; <a href="/contact">Contact</a></p>
     </footer>
 

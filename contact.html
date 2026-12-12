@@ -8,6 +8,8 @@
     <meta name="description"
         content="Get in touch with AltTab Technologies LLC for technical support, bug reports, or software partnership inquiries.">
     <link rel="stylesheet" href="style.css?v=2026-12-07">
+    <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+    <script src="theme.js" defer></script>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link rel="canonical" href="https://alttabtech.com/contact">
@@ -25,33 +27,49 @@
     <header>
         <div class="nav-container">
             <a href="/" class="brand-logo">AltTab<span>.</span></a>
-            <nav class="nav-links">
-                <a href="/">Home</a>
-                <a href="/about">About</a>
-                <a href="/products">Products</a>
-                <a href="/contact" class="active">Contact</a>
-            </nav>
+            <div class="nav-right">
+                <nav class="nav-links">
+                    <a href="/">Home</a>
+                    <a href="/about">About</a>
+                    <a href="/products">Products</a>
+                    <a href="/contact" class="active">Contact</a>
+                </nav>
+                <button type="button" class="theme-toggle" aria-label="Switch theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM11 1h2v3h-2zM11 20h2v3h-2zM1 11h3v2H1zM20 11h3v2h-3zM4.22 5.64l1.42-1.42 2.12 2.12-1.42 1.42zM16.24 17.66l1.42-1.42 2.12 2.12-1.42 1.42zM4.22 18.36l2.12-2.12 1.42 1.42-2.12 2.12zM16.24 6.34l2.12-2.12 1.42 1.42-2.12 2.12z"/></svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+                </button>
+            </div>
         </div>
     </header>
 
     <section class="hero">
         <h1 class="hero-title">Get in <span>Touch</span></h1>
-        <p class="hero-subtitle">Reach out for technical support or software partnership inquiries.</p>
+        <p class="hero-subtitle">Questions about an app, or want to talk about work? Pick the right inbox below.</p>
     </section>
 
     <main>
-        <section id="contact">
+        <section id="contact" class="pillars">
             <div class="contact-box">
-                <h2>Corporate Support & Business Inquiries</h2>
-                <p>Have technical questions regarding our software or potential software partnerships?</p>
-                <a href="mailto:contact@alttabtech.com">contact@alttabtech.com</a>
+                <h2 class="pillar-blue">App support</h2>
+                <p>Bug reports, feature requests, purchase or license questions for Kept, Oilbook, LumaLens, PadMute or
+                    Shutter Shade. Include the app name and your device or Windows version.</p>
+                <p><a href="mailto:support@alttabtech.com">support@alttabtech.com</a></p>
+            </div>
+            <div class="contact-box">
+                <h2 class="pillar-green">Work &amp; business</h2>
+                <p>Job opportunities, contract work, or anything else about AltTab Technologies.</p>
+                <p><a href="mailto:contact@alttabtech.com">contact@alttabtech.com</a></p>
+                <div class="profile-links">
+                    <a class="btn-outline" href="https://www.linkedin.com/in/andrew-blaine-allen/" target="_blank" rel="noopener">LinkedIn</a>
+                    <a class="btn-outline" href="https://github.com/PeacefulDivide" target="_blank" rel="noopener">GitHub</a>
+                </div>
             </div>
         </section>
     </main>
 
     <footer>
         <p>&copy; 2026 AltTab Technologies LLC. All rights reserved.</p>
-        <p>Registered Limited Liability Company &bull; Android &amp; Windows Software Development</p>
+        <p>Android &amp; Windows Software Development</p>
         <p><a href="/privacy">Privacy Policy</a> &bull; <a href="/contact">Contact</a></p>
     </footer>
 

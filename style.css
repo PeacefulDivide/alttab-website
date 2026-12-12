@@ -8,6 +8,52 @@
             --text-main: #f8fafc;
             --text-muted: #94a3b8;
             --text-subtle: #8896ab;
+            --accent-hover: #7dd3fc;
+            --pro-color: #fbbf24;
+            --header-bg: rgba(15, 23, 42, 0.85);
+            /* Store badges: Microsoft asks for the light badge on dark backgrounds and vice versa */
+            --show-on-dark: inline-block;
+            --show-on-light: none;
+            color-scheme: dark;
+        }
+
+        /* Light theme: chosen with the header toggle, or the visitor's system setting if they haven't chosen */
+        :root[data-theme="light"] {
+            --bg-dark: #f8fafc;
+            --surface-dark: #ffffff;
+            --surface-accent: rgba(3, 105, 161, 0.07);
+            --border-color: #d5dde8;
+            --accent-blue: #0369a1;
+            --accent-hover: #075985;
+            --accent-green: #047857;
+            --pro-color: #b45309;
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --text-subtle: #5b6779;
+            --header-bg: rgba(248, 250, 252, 0.85);
+            --show-on-dark: none;
+            --show-on-light: inline-block;
+            color-scheme: light;
+        }
+
+        @media (prefers-color-scheme: light) {
+            :root:not([data-theme="dark"]) {
+                --bg-dark: #f8fafc;
+                --surface-dark: #ffffff;
+                --surface-accent: rgba(3, 105, 161, 0.07);
+                --border-color: #d5dde8;
+                --accent-blue: #0369a1;
+                --accent-hover: #075985;
+                --accent-green: #047857;
+                --pro-color: #b45309;
+                --text-main: #0f172a;
+                --text-muted: #475569;
+                --text-subtle: #5b6779;
+                --header-bg: rgba(248, 250, 252, 0.85);
+                --show-on-dark: none;
+                --show-on-light: inline-block;
+                color-scheme: light;
+            }
         }
 
         * {
@@ -28,7 +74,7 @@
 
         /* Sticky Company Navigation */
         header {
-            background-color: rgba(15, 23, 42, 0.85);
+            background-color: var(--header-bg);
             backdrop-filter: blur(8px);
             border-bottom: 1px solid var(--border-color);
             position: sticky;
@@ -58,10 +104,12 @@
         }
 
         .nav-links a {
+            display: inline-block;
+            padding: 0.6rem 0.5rem;
             color: var(--text-muted);
             text-decoration: none;
             font-size: 0.9rem;
-            margin-left: 1.5rem;
+            margin-left: 0.75rem;
             transition: color 0.2s;
         }
 
@@ -72,16 +120,18 @@
 
         @media (max-width: 480px) {
             .nav-container {
-                flex-direction: column;
+                padding: 0.25rem 1rem;
                 gap: 0.5rem;
             }
 
-            .nav-links a:first-child {
-                margin-left: 0;
+            .brand-logo {
+                font-size: 1.1rem;
             }
 
             .nav-links a {
-                margin-left: 1rem;
+                margin-left: 0;
+                padding: 0.75rem 0.4rem;
+                font-size: 0.85rem;
             }
         }
 
@@ -89,7 +139,7 @@
         .hero {
             padding: 4.5rem 1.5rem 3.5rem;
             text-align: center;
-            background: radial-gradient(circle at top, #1e293b 0%, #0f172a 75%);
+            background: radial-gradient(circle at top, var(--surface-dark) 0%, var(--bg-dark) 75%);
             border-bottom: 1px solid var(--border-color);
         }
 
@@ -97,11 +147,18 @@
             font-size: clamp(2.2rem, 5vw, 3.2rem);
             font-weight: 800;
             letter-spacing: -0.04em;
+            line-height: 1.1;
             margin-bottom: 0.75rem;
         }
 
         .hero-title span {
             color: var(--accent-blue);
+        }
+
+        @media (max-width: 480px) {
+            .hero {
+                padding: 3rem 1.25rem 2.5rem;
+            }
         }
 
         .hero-subtitle {
@@ -212,10 +269,10 @@
             display: inline-flex;
             align-items: center;
             gap: 0.6rem;
-            background-color: #000;
-            color: #fff;
-            border: 1px solid var(--border-color);
-            padding: 0.6rem 1.2rem;
+            background-color: var(--accent-blue);
+            color: var(--bg-dark);
+            border: 1px solid var(--accent-blue);
+            padding: 0.7rem 1.3rem;
             border-radius: 0.5rem;
             font-size: 0.9rem;
             font-weight: 600;
@@ -224,9 +281,49 @@
         }
 
         .btn-playstore:hover {
-            border-color: var(--accent-blue);
+            border-color: var(--accent-hover);
             transform: translateY(-2px);
-            background-color: #090d16;
+            background-color: var(--accent-hover);
+        }
+
+        .btn-playstore:focus-visible {
+            outline: 2px solid var(--text-main);
+            outline-offset: 3px;
+        }
+
+        /* Secondary outline buttons (founder profile links) */
+        .profile-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+
+        .contact-box a.btn-outline {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            min-height: 44px;
+            padding: 0.55rem 1.1rem;
+            border: 1px solid var(--border-color);
+            border-radius: 0.5rem;
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: border-color 0.2s, color 0.2s;
+        }
+
+        .contact-box a.btn-outline:hover {
+            border-color: var(--accent-blue);
+            color: var(--accent-blue);
+            text-decoration: none;
+        }
+
+        .btn-outline svg {
+            width: 18px;
+            height: 18px;
+            fill: currentColor;
         }
 
         .btn-playstore svg {
@@ -256,7 +353,7 @@
         .app-preview-box {
             width: 100%;
             height: 240px;
-            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            background: linear-gradient(135deg, var(--bg-dark) 0%, var(--surface-dark) 100%);
             border: 1px solid var(--border-color);
             border-radius: 0.75rem;
             display: flex;
@@ -600,9 +697,21 @@
 
         .app-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            grid-template-columns: repeat(3, 1fr);
             gap: 1.25rem;
             margin-bottom: 3rem;
+        }
+
+        @media (max-width: 768px) {
+            .app-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .app-grid {
+                grid-template-columns: 1fr;
+            }
         }
 
         .app-card {
@@ -724,9 +833,215 @@
         .pro-badge {
             background-color: rgba(251, 191, 36, 0.1);
             border-color: rgba(251, 191, 36, 0.4);
-            color: #fbbf24;
+            color: var(--pro-color);
         }
 
         .btn-pro:hover {
-            border-color: #fbbf24;
+            border-color: var(--pro-color);
+        }
+        /* ---- Layout helpers (replace former inline styles) ---- */
+        .product-card.card-single {
+            grid-template-columns: 1fr;
+        }
+
+        .card-single .feature-bullets {
+            margin: 0.75rem 0 0;
+        }
+
+        .about-intro {
+            margin-bottom: 2rem;
+        }
+
+        .about-intro .product-desc {
+            margin-bottom: 1rem;
+        }
+
+        .product-desc:last-child,
+        .contact-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .contact-box.box-left {
+            text-align: left;
+        }
+
+        .pillars {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .pillars .contact-box {
+            text-align: left;
+            padding: 2rem;
+        }
+
+        .pillars h2 {
+            margin-bottom: 0.75rem;
+        }
+
+        .pillar-blue {
+            color: var(--accent-blue);
+        }
+
+        .pillar-green {
+            color: var(--accent-green);
+        }
+
+        .cta-row {
+            margin-bottom: 3rem;
+        }
+
+        .legal-note {
+            color: var(--text-subtle);
+            font-size: 0.8rem;
+            margin-top: 2rem;
+        }
+
+        .app-preview-box .app-image {
+            margin-bottom: 0.75rem;
+        }
+
+        .app-preview-box strong {
+            color: var(--text-main);
+            margin-bottom: 0.25rem;
+        }
+
+        .legal strong {
+            color: var(--text-main);
+        }
+
+        /* ---- Product page hero: icon, name, tagline ---- */
+        .hero-icon {
+            width: 72px;
+            height: 72px;
+            border-radius: 1.1rem;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
+            margin-bottom: 1rem;
+        }
+
+        .hero-title .hero-tagline {
+            display: block;
+            font-size: 0.5em;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-top: 0.4rem;
+        }
+
+        /* ---- Keyboard focus ---- */
+        a:focus-visible,
+        button:focus-visible {
+            outline: 2px solid var(--accent-blue);
+            outline-offset: 3px;
+            border-radius: 4px;
+        }
+
+        /* ---- Reduced motion ---- */
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                transition: none !important;
+                animation: none !important;
+                scroll-behavior: auto !important;
+            }
+
+            .btn-playstore:hover,
+            .app-card:hover,
+            img.zoomable:hover,
+            img.zoomable:focus-visible {
+                transform: none;
+            }
+        }
+
+        /* ---- Official store badges ---- */
+        .store-badge {
+            display: inline-block;
+            vertical-align: middle;
+            line-height: 0;
+            border-radius: 0.5rem;
+            transition: transform 0.2s ease;
+        }
+
+        .store-badge img {
+            width: 200px;
+            height: auto;
+        }
+
+        .store-badge:hover {
+            transform: translateY(-2px);
+        }
+
+        /* Google Play badge: same height as the Microsoft badge, original aspect ratio */
+        .store-badge img.badge-gp {
+            width: auto;
+            height: 55px;
+        }
+
+        .store-badge .badge-on-dark {
+            display: var(--show-on-dark);
+        }
+
+        .store-badge .badge-on-light {
+            display: var(--show-on-light);
+        }
+
+        .store-badge + .card-link {
+            margin-left: 1.5rem;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .store-badge:hover {
+                transform: none;
+            }
+        }
+
+        /* ---- Theme toggle ---- */
+        .nav-right {
+            display: flex;
+            align-items: center;
+        }
+
+        .theme-toggle {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            margin-left: 0.75rem;
+            border: 1px solid var(--border-color);
+            border-radius: 0.5rem;
+            background: transparent;
+            color: var(--text-muted);
+            cursor: pointer;
+            transition: color 0.2s, border-color 0.2s;
+        }
+
+        .theme-toggle:hover {
+            color: var(--accent-blue);
+            border-color: var(--accent-blue);
+        }
+
+        .theme-toggle svg {
+            width: 18px;
+            height: 18px;
+            fill: currentColor;
+        }
+
+        /* Dark theme shows the sun (switch to light); light theme shows the moon */
+        .theme-toggle .icon-sun {
+            display: var(--show-on-dark);
+        }
+
+        .theme-toggle .icon-moon {
+            display: var(--show-on-light);
+        }
+
+        @media (max-width: 480px) {
+            .theme-toggle {
+                width: 36px;
+                height: 36px;
+                margin-left: 0.25rem;
+            }
         }

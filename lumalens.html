@@ -8,6 +8,8 @@
     <meta name="description"
         content="LumaLens dims AMOLED screens below the system minimum with a flicker-free sub-pixel filter, in Classic or Fine styles, and helps reduce screen wear. Free on Google Play, with zero telemetry.">
     <link rel="stylesheet" href="style.css?v=2026-12-07">
+    <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+    <script src="theme.js" defer></script>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link rel="canonical" href="https://alttabtech.com/lumalens">
@@ -25,26 +27,29 @@
     <header>
         <div class="nav-container">
             <a href="/" class="brand-logo">AltTab<span>.</span></a>
-            <nav class="nav-links">
-                <a href="/">Home</a>
-                <a href="/about">About</a>
-                <a href="/products" class="active">Products</a>
-                <a href="/contact">Contact</a>
-            </nav>
+            <div class="nav-right">
+                <nav class="nav-links">
+                    <a href="/">Home</a>
+                    <a href="/about">About</a>
+                    <a href="/products" class="active">Products</a>
+                    <a href="/contact">Contact</a>
+                </nav>
+                <button type="button" class="theme-toggle" aria-label="Switch theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM11 1h2v3h-2zM11 20h2v3h-2zM1 11h3v2H1zM20 11h3v2h-3zM4.22 5.64l1.42-1.42 2.12 2.12-1.42 1.42zM16.24 17.66l1.42-1.42 2.12 2.12-1.42 1.42zM4.22 18.36l2.12-2.12 1.42 1.42-2.12 2.12zM16.24 6.34l2.12-2.12 1.42 1.42-2.12 2.12z"/></svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+                </button>
+            </div>
         </div>
     </header>
 
     <section class="hero">
-        <h1 class="hero-title">Luma<span>Lens</span></h1>
+        <img src="images/LumaLens.png" alt="" class="hero-icon">
+        <h1 class="hero-title">LumaLens <span class="hero-tagline">OLED Screen Dimmer</span></h1>
         <p class="hero-subtitle">An eye-care utility for light sensitivity and night use. Dim your AMOLED screen below
             the system minimum, without flicker.</p>
-        <a href="https://play.google.com/store/apps/details?id=com.github.peacefuldivide.lumalens&pcampaignid=web_share"
-            target="_blank" class="btn-playstore" rel="noopener">
-            <svg viewBox="0 0 24 24">
-                <path
-                    d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.5,12.92 20.16,13.19L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z" />
-            </svg>
-            Get Free on Google Play
+        <a href="https://play.google.com/store/apps/details?id=com.github.peacefuldivide.lumalens&pcampaignid=web_share" target="_blank" rel="noopener" class="store-badge">
+            <img class="badge-gp" src="images/badges/Badge_GetItOnGP_enus_Digital_Fullcolor_GooglePlay.svg" width="185" height="55"
+                alt="Get LumaLens on Google Play">
         </a>
     </section>
 
@@ -74,10 +79,10 @@
                 alt="LumaLens setup complete screen listing included free and Pro features" loading="lazy">
         </div>
 
-        <div class="product-card" style="grid-template-columns: 1fr;">
+        <div class="product-card card-single">
             <div class="product-info">
                 <span class="product-badge">Features</span>
-                <ul class="feature-bullets" style="margin-bottom: 0; margin-top: 0.75rem;">
+                <ul class="feature-bullets">
                     <li>Sub-pixel mesh overlay that dims AMOLED screens beyond system limits, with no flicker</li>
                     <li>Two filter styles: Classic, the original mesh, and Ultra Fine, a 1-pixel mesh that stays easier to read at higher intensities</li>
                     <li>Active burn-in protection with pixel-shifting every 2 minutes</li>
@@ -136,31 +141,28 @@
             </tbody>
         </table>
 
-        <div style="margin-bottom: 3rem;">
-            <a href="https://play.google.com/store/apps/details?id=com.github.peacefuldivide.lumalens.pro&pcampaignid=web_share"
-                target="_blank" class="btn-playstore" rel="noopener">
-                <svg viewBox="0 0 24 24">
-                    <path
-                        d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.5,12.92 20.16,13.19L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z" />
-                </svg>
-                Get Pro on Google Play
+        <div class="cta-row">
+            <a href="https://play.google.com/store/apps/details?id=com.github.peacefuldivide.lumalens.pro&pcampaignid=web_share" target="_blank" rel="noopener" class="store-badge">
+                <img class="badge-gp" src="images/badges/Badge_GetItOnGP_enus_Digital_Fullcolor_GooglePlay.svg" width="185" height="55"
+                    alt="Get LumaLens Pro on Google Play">
             </a>
         </div>
 
-        <div class="contact-box" style="text-align: left;">
+        <div class="contact-box box-left">
             <h2>Private by design</h2>
             <p>No ads, no analytics, no tracking. The accessibility service is used only to draw the true black
                 pixel mesh overlay on top of everything on screen; it does not read your screen content. <a
                     href="https://peacefuldivide.github.io/lumalens-legal/" target="_blank" rel="noopener">LumaLens
                     privacy policy</a> &bull; <a href="/privacy">Company privacy policy</a></p>
-            <p style="margin-bottom: 0;">Questions or bug reports? <a
+            <p>Questions or bug reports? <a
                     href="mailto:support@alttabtech.com">support@alttabtech.com</a></p>
         </div>
+        <p class="legal-note">Google Play and the Google Play logo are trademarks of Google LLC.</p>
     </main>
 
     <footer>
         <p>&copy; 2026 AltTab Technologies LLC. All rights reserved.</p>
-        <p>Registered Limited Liability Company &bull; Android &amp; Windows Software Development</p>
+        <p>Android &amp; Windows Software Development</p>
         <p><a href="/privacy">Privacy Policy</a> &bull; <a href="/contact">Contact</a></p>
     </footer>
 

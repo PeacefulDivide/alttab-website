@@ -8,6 +8,8 @@
     <meta name="description"
         content="PadMute mutes and unmutes all your microphones with one keypress or controller shortcut, from any app or game. Xbox, PlayStation and Switch Pro controllers. Windows 10 and 11.">
     <link rel="stylesheet" href="style.css?v=2026-12-07">
+    <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+    <script src="theme.js" defer></script>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link rel="canonical" href="https://alttabtech.com/padmute">
@@ -25,26 +27,30 @@
     <header>
         <div class="nav-container">
             <a href="/" class="brand-logo">AltTab<span>.</span></a>
-            <nav class="nav-links">
-                <a href="/">Home</a>
-                <a href="/about">About</a>
-                <a href="/products" class="active">Products</a>
-                <a href="/contact">Contact</a>
-            </nav>
+            <div class="nav-right">
+                <nav class="nav-links">
+                    <a href="/">Home</a>
+                    <a href="/about">About</a>
+                    <a href="/products" class="active">Products</a>
+                    <a href="/contact">Contact</a>
+                </nav>
+                <button type="button" class="theme-toggle" aria-label="Switch theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM11 1h2v3h-2zM11 20h2v3h-2zM1 11h3v2H1zM20 11h3v2h-3zM4.22 5.64l1.42-1.42 2.12 2.12-1.42 1.42zM16.24 17.66l1.42-1.42 2.12 2.12-1.42 1.42zM4.22 18.36l2.12-2.12 1.42 1.42-2.12 2.12zM16.24 6.34l2.12-2.12 1.42 1.42-2.12 2.12z"/></svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+                </button>
+            </div>
         </div>
     </header>
 
     <section class="hero">
-        <h1 class="hero-title">Pad<span>Mute</span></h1>
+        <img src="images/PadMute.png" alt="" class="hero-icon">
+        <h1 class="hero-title">PadMute <span class="hero-tagline">Mute Mic with Keyboard &amp; Gamepad</span></h1>
         <p class="hero-subtitle">Mute every microphone in one press, with your keyboard or your gamepad, from any app
             or game.</p>
-        <a href="https://apps.microsoft.com/detail/9N3NML89KZHQ?hl=en-us&gl=US&ocid=pdpshare" target="_blank"
-            class="btn-playstore" rel="noopener">
-            <svg viewBox="0 0 24 24" style="fill: currentColor;">
-                <path
-                    d="M3 5.5l7.5-1v7H3zM11.5 4.3L21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.3z" />
-            </svg>
-            Get Free on Microsoft Store
+        <a href="https://apps.microsoft.com/detail/9N3NML89KZHQ?referrer=appbadge&mode=full" target="_blank" rel="noopener noreferrer"
+            class="store-badge">
+            <img class="badge-on-dark" src="https://get.microsoft.com/images/en-us%20light.svg" width="200" alt="Get it from Microsoft" loading="lazy">
+            <img class="badge-on-light" src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Get it from Microsoft" loading="lazy">
         </a>
     </section>
 
@@ -72,10 +78,10 @@
                 mutes or unmutes all of your microphones, from anywhere.</p>
         </section>
 
-        <div class="product-card" style="grid-template-columns: 1fr;">
+        <div class="product-card card-single">
             <div class="product-info">
                 <span class="product-badge">Features</span>
-                <ul class="feature-bullets" style="margin-bottom: 0; margin-top: 0.75rem;">
+                <ul class="feature-bullets">
                     <li>Mutes every microphone at once, so it works with Discord, Teams, Zoom, OBS and in-game voice
                         chat</li>
                     <li>Keyboard hotkey, ready out of the box (Ctrl+Shift+M)</li>
@@ -147,23 +153,23 @@
             </tbody>
         </table>
 
-        <div class="contact-box" style="text-align: left;">
+        <div class="contact-box box-left">
             <h2>Private by design</h2>
             <p>PadMute never records or listens to audio. It has no accounts, no ads and no analytics, makes no network
                 requests of its own apart from the Microsoft Store license check, and keeps all settings on your PC.
                 <a href="/privacy">Read the privacy policy</a>.</p>
-            <p style="margin-bottom: 0;">Questions or bug reports? <a
+            <p>Questions or bug reports? <a
                     href="mailto:support@alttabtech.com">support@alttabtech.com</a></p>
         </div>
 
-        <p style="color: var(--text-subtle); font-size: 0.8rem; margin-top: 2rem;">Xbox is a trademark of Microsoft.
+        <p class="legal-note">Microsoft, Xbox and the Microsoft Store logo are trademarks of the Microsoft group of companies.
             PlayStation, DualSense and DualShock are trademarks of Sony Interactive Entertainment. Nintendo Switch is a
             trademark of Nintendo. PadMute is not affiliated with or endorsed by these companies.</p>
     </main>
 
     <footer>
         <p>&copy; 2026 AltTab Technologies LLC. All rights reserved.</p>
-        <p>Registered Limited Liability Company &bull; Android &amp; Windows Software Development</p>
+        <p>Android &amp; Windows Software Development</p>
         <p><a href="/privacy">Privacy Policy</a> &bull; <a href="/contact">Contact</a></p>
     </footer>
 
