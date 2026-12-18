@@ -988,7 +988,17 @@
         }
 
         .store-badge + .card-link {
+            display: inline-block;
             margin-left: 1.5rem;
+            white-space: nowrap; /* never split "Screenshots & details" across lines */
+        }
+
+        /* Phones: put the details link on its own line under the badge */
+        @media (max-width: 480px) {
+            .store-badge + .card-link {
+                display: block;
+                margin: 0.75rem 0 0;
+            }
         }
 
         @media (prefers-reduced-motion: reduce) {
