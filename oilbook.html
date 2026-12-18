@@ -7,7 +7,7 @@
     <title>Oilbook: Car Maintenance Log | AltTab Technologies LLC</title>
     <meta name="description"
         content="Oilbook is an offline maintenance log and oil change reminder app for cars, trucks, mowers, boats and small engines. No account, no ads, and no internet permission. Free on Google Play.">
-    <link rel="stylesheet" href="style.css?v=2026-12-17">
+    <link rel="stylesheet" href="style.css?v=2026-12-18c">
     <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
     <script src="theme.js" defer></script>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -20,6 +20,29 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://alttabtech.com/oilbook">
     <meta property="og:image" content="https://alttabtech.com/images/oilbook/oilbook-1.jpg">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Oilbook",
+      "description": "Oilbook is an offline maintenance log and oil change reminder app for cars, trucks, mowers, boats and small engines. No account, no ads, and no internet permission. Free on Google Play.",
+      "operatingSystem": "Android",
+      "applicationCategory": "LifestyleApplication",
+      "url": "https://alttabtech.com/oilbook",
+      "image": "https://alttabtech.com/images/Oilbook.png",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.alttabtechnologies.garagelog&pcampaignid=web_share",
+      "publisher": {
+        "@type": "Organization",
+        "name": "AltTab Technologies LLC",
+        "url": "https://alttabtech.com"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    }
+    </script>
 </head>
 
 <body>
@@ -110,7 +133,8 @@
         <section class="section-header">
             <h2 class="section-title">Free and Pro</h2>
             <p class="section-desc">Everything you need to keep a complete record is free, with no limit on vehicles.
-                Pro is available monthly, yearly or as a one-time lifetime purchase through Google Play. If a
+                Pro is $2.99 a month, $12.99 a year, or $29.99 once for lifetime access, through Google Play.
+                Prices are in US dollars. If a
                 subscription ends, nothing you entered is ever locked or hidden.</p>
         </section>
 
@@ -205,17 +229,55 @@
             <p>Questions or bug reports? <a
                     href="mailto:support@alttabtech.com">support@alttabtech.com</a></p>
         </div>
+        <div class="contact-box get-app">
+            <h2>Get Oilbook</h2>
+            <p>Free on Google Play. No account, no ads, and it works with no signal.</p>
+            <a href="https://play.google.com/store/apps/details?id=com.alttabtechnologies.garagelog&pcampaignid=web_share" target="_blank" rel="noopener" class="store-badge">
+                <img class="badge-gp" src="images/badges/Badge_GetItOnGP_enus_Digital_Fullcolor_GooglePlay.svg" width="185" height="55"
+                    alt="Get Oilbook on Google Play">
+            </a>
+        </div>
+
+        <section class="more-from">
+            <div class="more-head">
+                <h2 class="section-title">More from AltTab</h2>
+                <div class="more-nav">
+                    <button type="button" class="more-btn" data-dir="-1" aria-label="Show previous apps"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                    <button type="button" class="more-btn" data-dir="1" aria-label="Show more apps"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                </div>
+            </div>
+            <div class="more-apps" tabindex="0" role="region" aria-label="More apps from AltTab">
+                <a class="more-app" href="/kept">
+                    <img src="images/Kept.png" alt="" width="48" height="48" loading="lazy">
+                    <span><strong>Kept</strong> <span>Private home inventory</span></span>
+                </a>
+                <a class="more-app" href="/lumalens">
+                    <img src="images/LumaLens.png" alt="" width="48" height="48" loading="lazy">
+                    <span><strong>LumaLens</strong> <span>Dim your OLED screen below the minimum</span></span>
+                </a>
+                <a class="more-app" href="/padmute">
+                    <img src="images/PadMute.png" alt="" width="48" height="48" loading="lazy">
+                    <span><strong>PadMute</strong> <span>Mute your mic from a keyboard or gamepad</span></span>
+                </a>
+                <a class="more-app" href="/shuttershade">
+                    <img src="images/ShutterShade.png" alt="" width="48" height="48" loading="lazy">
+                    <span><strong>Shutter Shade</strong> <span>Night light that turns off for games</span></span>
+                </a>
+            </div>
+            <a href="/products" class="card-link">See all apps &rarr;</a>
+        </section>
+
         <p class="legal-note">Google Play and the Google Play logo are trademarks of Google LLC.</p>
     </main>
 
     <footer>
         <p>&copy; 2026 AltTab Technologies LLC. All rights reserved.</p>
-        <p>Android &amp; Windows Software Development</p>
         <p><a href="/privacy">Privacy Policy</a> &bull; <a href="/contact">Contact</a></p>
     </footer>
 
-    <script src="lightbox.js?v=2026-12-07"></script>
+    <script src="lightbox.js?v=2026-12-18"></script>
     <script src="video-embed.js?v=2026-12-07"></script>
+    <script src="carousel.js?v=2026-12-18" defer></script>
 </body>
 
 </html>

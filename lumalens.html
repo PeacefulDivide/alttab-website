@@ -6,8 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LumaLens: OLED Screen Dimmer | AltTab Technologies LLC</title>
     <meta name="description"
-        content="LumaLens dims AMOLED screens below the system minimum with a flicker-free sub-pixel filter, in Classic or Fine styles, and helps reduce screen wear. Free on Google Play, with zero telemetry.">
-    <link rel="stylesheet" href="style.css?v=2026-12-17">
+        content="LumaLens dims AMOLED screens below the system minimum with a sub-pixel filter, in Classic or Fine styles, and helps reduce screen wear. Free on Google Play, with zero telemetry.">
+    <link rel="stylesheet" href="style.css?v=2026-12-18c">
     <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
     <script src="theme.js" defer></script>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -16,10 +16,57 @@
 
     <meta property="og:title" content="LumaLens: OLED Screen Dimmer">
     <meta property="og:description"
-        content="Dim AMOLED screens beyond system limits without flicker, with automatic burn-in protection.">
+        content="Dim AMOLED screens beyond system limits, with automatic burn-in protection.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://alttabtech.com/lumalens">
     <meta property="og:image" content="https://alttabtech.com/images/lumalens/lumalens-1.jpg">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "LumaLens",
+          "description": "LumaLens dims AMOLED screens below the system minimum with a sub-pixel filter, in Classic or Fine styles, and helps reduce screen wear. Free on Google Play, with zero telemetry.",
+          "operatingSystem": "Android",
+          "applicationCategory": "UtilitiesApplication",
+          "url": "https://alttabtech.com/lumalens",
+          "image": "https://alttabtech.com/images/LumaLens.png",
+          "installUrl": "https://play.google.com/store/apps/details?id=com.github.peacefuldivide.lumalens&pcampaignid=web_share",
+          "publisher": {
+            "@type": "Organization",
+            "name": "AltTab Technologies LLC",
+            "url": "https://alttabtech.com"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "LumaLens Pro",
+          "description": "The paid edition of LumaLens, which adds the advanced filter controls.",
+          "operatingSystem": "Android",
+          "applicationCategory": "UtilitiesApplication",
+          "url": "https://alttabtech.com/lumalens",
+          "image": "https://alttabtech.com/images/LumaLensPRO.png",
+          "installUrl": "https://play.google.com/store/apps/details?id=com.github.peacefuldivide.lumalens.pro&pcampaignid=web_share",
+          "publisher": {
+            "@type": "Organization",
+            "name": "AltTab Technologies LLC",
+            "url": "https://alttabtech.com"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "1.99",
+            "priceCurrency": "USD"
+          }
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
@@ -46,7 +93,7 @@
         <img src="images/LumaLens.png" alt="" class="hero-icon">
         <h1 class="hero-title">LumaLens <span class="hero-tagline">OLED Screen Dimmer</span></h1>
         <p class="hero-subtitle">An eye-care utility for light sensitivity and night use. Dim your AMOLED screen below
-            the system minimum, without flicker.</p>
+            the system minimum.</p>
         <a href="https://play.google.com/store/apps/details?id=com.github.peacefuldivide.lumalens&pcampaignid=web_share" target="_blank" rel="noopener" class="store-badge">
             <img class="badge-gp" src="images/badges/Badge_GetItOnGP_enus_Digital_Fullcolor_GooglePlay.svg" width="185" height="55"
                 alt="Get LumaLens on Google Play">
@@ -79,13 +126,24 @@
                 alt="LumaLens setup complete screen listing included free and Pro features" loading="lazy">
         </div>
 
+        <section class="section-header">
+            <h2 class="section-title">The problem it solves</h2>
+            <p class="section-desc">Android&rsquo;s lowest brightness setting is still too bright in a dark room or for
+                light-sensitive eyes. LumaLens goes further by laying a fine mesh of pure black pixels over the screen.
+                On an AMOLED display a black pixel is switched off and gives off no light, so the more of the mesh is
+                filled in, the dimmer the whole screen gets, without the system brightness going any lower. To protect
+                the screen from burn-in, the mesh shifts position every 2 minutes, which you may notice briefly if you are looking at the
+                screen.
+                Pro lets you set how often it shifts.</p>
+        </section>
+
         <div class="product-card card-single">
             <div class="product-info">
                 <span class="product-badge">Features</span>
                 <ul class="feature-bullets">
-                    <li>Sub-pixel mesh overlay that dims AMOLED screens beyond system limits, with no flicker</li>
+                    <li>Sub-pixel mesh overlay that dims AMOLED screens beyond system limits</li>
                     <li>Two filter styles: Classic, the original mesh, and Ultra Fine, a 1-pixel mesh that stays easier to read at higher intensities</li>
-                    <li>Active burn-in protection with pixel-shifting every 2 minutes</li>
+                    <li>Burn-in protection that shifts the mesh every 2 minutes, a small change you may notice if you are watching</li>
                     <li>Quick intensity toggles right in the status bar notification, kept in sync with the app</li>
                     <li>Naturally cuts power draw on AMOLED displays by filtering pixels</li>
                     <li>Privacy-first: zero telemetry, and the free app is 100% offline</li>
@@ -95,8 +153,8 @@
 
         <section class="section-header">
             <h2 class="section-title">Free and Pro</h2>
-            <p class="section-desc">LumaLens Pro is a separate unlock app on Google Play that adds the advanced filter
-                controls.</p>
+            <p class="section-desc">LumaLens Pro is a separate $1.99 unlock app on Google Play that adds the advanced
+                filter controls. Prices are in US dollars.</p>
         </section>
 
         <table class="compare-table">
@@ -109,7 +167,7 @@
             </thead>
             <tbody>
                 <tr>
-                    <td>Flicker-free sub-pixel dimming</td>
+                    <td>Sub-pixel mesh dimming</td>
                     <td>Yes</td>
                     <td>Yes</td>
                 </tr>
@@ -141,13 +199,6 @@
             </tbody>
         </table>
 
-        <div class="cta-row">
-            <a href="https://play.google.com/store/apps/details?id=com.github.peacefuldivide.lumalens.pro&pcampaignid=web_share" target="_blank" rel="noopener" class="store-badge">
-                <img class="badge-gp" src="images/badges/Badge_GetItOnGP_enus_Digital_Fullcolor_GooglePlay.svg" width="185" height="55"
-                    alt="Get LumaLens Pro on Google Play">
-            </a>
-        </div>
-
         <div class="contact-box box-left">
             <h2>Private by design</h2>
             <p>No ads, no analytics, no tracking. The accessibility service is used only to draw the true black
@@ -157,17 +208,68 @@
             <p>Questions or bug reports? <a
                     href="mailto:support@alttabtech.com">support@alttabtech.com</a></p>
         </div>
+        <div class="contact-box get-app">
+            <h2>Get LumaLens</h2>
+            <p>LumaLens is free on Google Play. LumaLens Pro is a separate $1.99 app that adds the advanced filter
+                controls.</p>
+            <div class="badge-pair">
+                <div class="badge-option">
+                    <a href="https://play.google.com/store/apps/details?id=com.github.peacefuldivide.lumalens&pcampaignid=web_share" target="_blank" rel="noopener" class="store-badge">
+                        <img class="badge-gp" src="images/badges/Badge_GetItOnGP_enus_Digital_Fullcolor_GooglePlay.svg" width="185" height="55"
+                            alt="Get LumaLens on Google Play">
+                    </a>
+                    <span>LumaLens &middot; Free</span>
+                </div>
+                <div class="badge-option">
+                    <a href="https://play.google.com/store/apps/details?id=com.github.peacefuldivide.lumalens.pro&pcampaignid=web_share" target="_blank" rel="noopener" class="store-badge">
+                        <img class="badge-gp" src="images/badges/Badge_GetItOnGP_enus_Digital_Fullcolor_GooglePlay.svg" width="185" height="55"
+                            alt="Get LumaLens Pro on Google Play">
+                    </a>
+                    <span>LumaLens Pro &middot; $1.99</span>
+                </div>
+            </div>
+        </div>
+
+        <section class="more-from">
+            <div class="more-head">
+                <h2 class="section-title">More from AltTab</h2>
+                <div class="more-nav">
+                    <button type="button" class="more-btn" data-dir="-1" aria-label="Show previous apps"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                    <button type="button" class="more-btn" data-dir="1" aria-label="Show more apps"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                </div>
+            </div>
+            <div class="more-apps" tabindex="0" role="region" aria-label="More apps from AltTab">
+                <a class="more-app" href="/shuttershade">
+                    <img src="images/ShutterShade.png" alt="" width="48" height="48" loading="lazy">
+                    <span><strong>Shutter Shade</strong> <span>Night light that turns off for games</span></span>
+                </a>
+                <a class="more-app" href="/padmute">
+                    <img src="images/PadMute.png" alt="" width="48" height="48" loading="lazy">
+                    <span><strong>PadMute</strong> <span>Mute your mic from a keyboard or gamepad</span></span>
+                </a>
+                <a class="more-app" href="/oilbook">
+                    <img src="images/Oilbook.png" alt="" width="48" height="48" loading="lazy">
+                    <span><strong>Oilbook</strong> <span>Offline maintenance log for every vehicle</span></span>
+                </a>
+                <a class="more-app" href="/kept">
+                    <img src="images/Kept.png" alt="" width="48" height="48" loading="lazy">
+                    <span><strong>Kept</strong> <span>Private home inventory</span></span>
+                </a>
+            </div>
+            <a href="/products" class="card-link">See all apps &rarr;</a>
+        </section>
+
         <p class="legal-note">Google Play and the Google Play logo are trademarks of Google LLC.</p>
     </main>
 
     <footer>
         <p>&copy; 2026 AltTab Technologies LLC. All rights reserved.</p>
-        <p>Android &amp; Windows Software Development</p>
         <p><a href="/privacy">Privacy Policy</a> &bull; <a href="/contact">Contact</a></p>
     </footer>
 
-    <script src="lightbox.js?v=2026-12-07"></script>
+    <script src="lightbox.js?v=2026-12-18"></script>
     <script src="video-embed.js?v=2026-12-07"></script>
+    <script src="carousel.js?v=2026-12-18" defer></script>
 </body>
 
 </html>

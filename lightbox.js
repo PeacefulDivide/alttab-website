@@ -10,10 +10,10 @@
     box.setAttribute('aria-modal', 'true');
     box.setAttribute('aria-label', 'Screenshot viewer');
     box.innerHTML =
-        '<button class="lightbox-close" aria-label="Close">&times;</button>' +
-        '<button class="lightbox-prev" aria-label="Previous screenshot">&lsaquo;</button>' +
+        '<button class="lightbox-close" aria-label="Close"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
+        '<button class="lightbox-prev" aria-label="Previous screenshot"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
         '<img alt="">' +
-        '<button class="lightbox-next" aria-label="Next screenshot">&rsaquo;</button>';
+        '<button class="lightbox-next" aria-label="Next screenshot"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg></button>';
     document.body.appendChild(box);
 
     var big = box.querySelector('img');
